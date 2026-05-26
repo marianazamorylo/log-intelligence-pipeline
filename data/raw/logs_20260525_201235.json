@@ -1,0 +1,1258 @@
+[
+    {
+        "timestamp": "2026-05-25T19:32:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:32:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:25:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:41:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 300
+    },
+    {
+        "timestamp": "2026-05-25T20:01:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:55:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:43:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:14:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 186
+    },
+    {
+        "timestamp": "2026-05-25T20:12:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 95
+    },
+    {
+        "timestamp": "2026-05-25T20:12:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 95
+    },
+    {
+        "timestamp": "2026-05-25T19:55:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 41
+    },
+    {
+        "timestamp": "2026-05-25T19:22:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:39:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:24:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 288
+    },
+    {
+        "timestamp": "2026-05-25T19:34:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 488
+    },
+    {
+        "timestamp": "2026-05-25T20:01:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:56:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:56:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:19:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:00:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:53:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 245
+    },
+    {
+        "timestamp": "2026-05-25T20:03:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:35:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 135
+    },
+    {
+        "timestamp": "2026-05-25T19:28:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 158
+    },
+    {
+        "timestamp": "2026-05-25T19:54:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 435
+    },
+    {
+        "timestamp": "2026-05-25T19:36:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:35:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 21
+    },
+    {
+        "timestamp": "2026-05-25T19:29:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:53:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 373
+    },
+    {
+        "timestamp": "2026-05-25T19:33:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:31:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:56:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:14:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:57:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 86
+    },
+    {
+        "timestamp": "2026-05-25T19:35:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 48
+    },
+    {
+        "timestamp": "NOT_A_DATE_123",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 391
+    },
+    {
+        "timestamp": "2026-05-25T19:27:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 119
+    },
+    {
+        "timestamp": "2026-05-25T20:08:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 64
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:51:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 54
+    },
+    {
+        "timestamp": "2026-05-25T19:31:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": null,
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 156
+    },
+    {
+        "timestamp": "2026-05-25T19:34:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 108
+    },
+    {
+        "timestamp": "2026-05-25T19:36:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:19:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 412
+    },
+    {
+        "timestamp": "2026-05-25T19:47:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 91
+    },
+    {
+        "timestamp": "2026-05-25T19:23:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:04:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:03:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 348
+    },
+    {
+        "timestamp": "2026-05-25T19:30:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 34
+    },
+    {
+        "timestamp": "NOT_A_DATE_123",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:34:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:16:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 243
+    },
+    {
+        "timestamp": "2026-05-25T19:59:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:50:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 223
+    },
+    {
+        "timestamp": "2026-05-25T19:40:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:08:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 378
+    },
+    {
+        "timestamp": "2026-05-25T19:13:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 485
+    },
+    {
+        "timestamp": "2026-05-25T19:18:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:45:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 341
+    },
+    {
+        "timestamp": "2026-05-25T19:40:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:35:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:08:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:42:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 442
+    },
+    {
+        "timestamp": "2026-05-25T19:33:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:58:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:05:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:26:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "CRITICAL_EXPLOSION",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:40:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:55:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:26:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:53:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:07:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:01:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 313
+    },
+    {
+        "timestamp": "2026-05-25T19:46:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:13:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:09:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 367
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:12:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:25:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:25:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:11:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 349
+    },
+    {
+        "timestamp": "2026-05-25T20:11:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 452
+    },
+    {
+        "timestamp": "2026-05-25T19:20:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:08:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 170
+    },
+    {
+        "timestamp": "2026-05-25T19:15:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 303
+    },
+    {
+        "timestamp": "2026-05-25T20:08:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:35:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:37:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "NOT_A_DATE_123",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:24:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 84
+    },
+    {
+        "timestamp": "2026-05-25T19:40:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:12:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:18:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:40:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 493
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:13:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:16:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:55:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 132
+    },
+    {
+        "timestamp": "2026-05-25T20:05:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 110
+    },
+    {
+        "timestamp": "2026-05-25T19:59:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:31:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:03:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:38:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 126
+    },
+    {
+        "timestamp": "2026-05-25T19:38:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 126
+    },
+    {
+        "timestamp": "2026-05-25T19:54:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 148
+    },
+    {
+        "timestamp": "2026-05-25T19:31:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:00:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 227
+    },
+    {
+        "timestamp": "2026-05-25T19:46:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:03:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:57:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:04:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:12:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 205
+    },
+    {
+        "timestamp": "2026-05-25T19:19:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:13:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:01:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 144
+    },
+    {
+        "timestamp": "2026-05-25T20:07:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:00:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:57:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 456
+    },
+    {
+        "timestamp": "2026-05-25T20:07:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:41:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:45:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 390
+    },
+    {
+        "timestamp": "2026-05-25T19:50:35.394378Z",
+        "device_id": "DEV-009",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:05:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 126
+    },
+    {
+        "timestamp": "2026-05-25T19:30:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:15:35.394378Z",
+        "device_id": "DEV-006",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:15:35.394378Z",
+        "device_id": "DEV-004",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "Delayed response from broker",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:10:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:06:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 28
+    },
+    {
+        "timestamp": "2026-05-25T19:49:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "ERROR",
+        "message": "ERR_001: Connection timeout",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:56:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "INFO",
+        "message": "Data sync successful",
+        "duration_ms": 132
+    },
+    {
+        "timestamp": "2026-05-25T19:39:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:33:35.394378Z",
+        "device_id": "DEV-008",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 248
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:02:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "ERROR",
+        "message": "ERR_003: Write permission denied",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:44:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "Memory threshold exceeded",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:33:35.394378Z",
+        "device_id": "DEV-007",
+        "device_type": "IoT_Sensor_A",
+        "event_type": "INFO",
+        "message": "Battery level normal",
+        "duration_ms": 99
+    },
+    {
+        "timestamp": "2026-05-25T19:27:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Keep-alive ping sent",
+        "duration_ms": 445
+    },
+    {
+        "timestamp": "2026-05-25T19:31:35.394378Z",
+        "device_id": "DEV-002",
+        "device_type": "Gateway_Main",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:11:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_004: Hardware failure",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:43:35.394378Z",
+        "device_id": "DEV-010",
+        "device_type": "Edge_Compute_X",
+        "event_type": "ERROR",
+        "message": "ERR_002: Authentication failed",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T19:57:35.394378Z",
+        "device_id": "DEV-003",
+        "device_type": "Gateway_Main",
+        "event_type": null,
+        "message": "Connection established",
+        "duration_ms": 146
+    },
+    {
+        "timestamp": "2026-05-25T20:11:35.394378Z",
+        "device_id": null,
+        "device_type": "IoT_Sensor_A",
+        "event_type": "WARNING",
+        "message": "High CPU utilization",
+        "duration_ms": null
+    },
+    {
+        "timestamp": "2026-05-25T20:12:35.394378Z",
+        "device_id": "DEV-001",
+        "device_type": "Gateway_Main",
+        "event_type": "INFO",
+        "message": "Connection established",
+        "duration_ms": 199
+    },
+    {
+        "timestamp": "2026-05-25T19:24:35.394378Z",
+        "device_id": "DEV-005",
+        "device_type": "Edge_Compute_X",
+        "event_type": "WARNING",
+        "message": "Weak signal strength",
+        "duration_ms": null
+    }
+]

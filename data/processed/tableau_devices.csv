@@ -1,0 +1,11 @@
+device_id	device_type
+DEV-010	Edge_Compute_X
+DEV-005	Edge_Compute_X
+DEV-008	IoT_Sensor_A
+DEV-006	Gateway_Main
+DEV-004	IoT_Sensor_A
+DEV-009	IoT_Sensor_A
+DEV-003	Gateway_Main
+DEV-002	Gateway_Main
+DEV-007	IoT_Sensor_A
+DEV-001	Gateway_Main
