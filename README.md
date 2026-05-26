@@ -1,84 +1,214 @@
-Log Intelligence & Device Monitoring Pipeline
-This project is a local data engineering prototype designed to collect, process, monitor, and analyze semi-structured log data from simulated IoT and Edge devices.
+# Log Intelligence & Device Monitoring Pipeline
 
-The main goal of this system is to provide infrastructure engineers with automated data cleaning tools, reliable storage, and an interactive dashboard for troubleshooting error spikes and monitoring device health.
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue)
+![Docker](https://img.shields.io/badge/Docker-enabled-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red)
 
-Architecture Overview
-The project structure cleanly separates individual engineering layers to ensure data isolation, modularity, and easy debugging:
+A local Data Engineering project designed to simulate IoT/Edge device telemetry processing using a complete ETL workflow.
 
-Data Ingestion Layer: Synthetic log generators emit operational telemetry directly into data/raw/ as JSON files. The ETL pipeline identifies and processes the latest available batch.
+The platform collects semi-structured JSON logs, cleans and validates the data, stores it in PostgreSQL, and visualizes operational metrics through an interactive Streamlit dashboard.
 
-Processing Layer (ETL): A Python script structures raw inputs, drops duplicates, removes incomplete rows, validates data formats (like timestamps), and applies Regex mapping to parse error sub-codes.
+# Features
 
-Storage Layer: PostgreSQL running as a Docker container. Data is mapped using a relational Star Schema (devices as a dimension table and device_events as a fact table).
+- Automated ETL pipeline
+- Synthetic IoT log generation
+- Data cleaning & validation
+- Regex-based error code extraction
+- PostgreSQL star schema storage
+- Pipeline observability & logging
+- Interactive Streamlit dashboard
+- Dockerized infrastructure
 
-Observability & Quality Layer: Tracks every pipeline execution. It captures success status, counts of processed/failed records, and errors, saving them to the pipeline_runs table and a local pipeline.log file.
 
-Visualization Layer: A Streamlit web application running Plotly Express visuals to track device metrics, error rates, and failure timelines.
+# Architecture
 
-Tooling Decisions & Reasoning
-Orchestration & OS: Docker & Docker-Compose
-Ensures container isolation and identical runtime environments. It completely eliminates the "works on my machine" problem for the evaluation team, guaranteeing the platform boots up instantly with all dependencies pre-configured.
+```text
+Synthetic Log Generator
+          ↓
+      Raw JSON Logs
+          ↓
+    ETL Pipeline (Pandas)
+          ↓
+      PostgreSQL
+          ↓
+ Streamlit Dashboard
 
-Database Engine: PostgreSQL (v16+)
-An industry-standard relational engine chosen for its robust ACID compliance, superior analytical capabilities (window functions), and excellent native B-Tree indexing which ensures high-performance retrieval.
+# Tech Stack
 
-Data Processing: Python 3.13 & Pandas
-Pandas enables vector-based, high-performance data manipulation, memory-efficient data cleaning routines, structural validation, and seamless integration with SQL database connectors.
+| Layer          | Technology                 |
+| -------------- | -------------------------- |
+| Language       | Python 3.13                |
+| Database       | PostgreSQL 16              |
+| Processing     | Pandas                     |
+| Visualization  | Streamlit + Plotly Express |
+| Infrastructure | Docker & Docker Compose    |
+| Logging        | Python Logging Module      |
 
-Visualization: Streamlit & Plotly Express
-Streamlit rapidly transforms data scripts into interactive, shareable web applications without frontend overhead. Plotly provides highly responsive, SVG-based interactive charts tailored for real-time zooming and filtering during live triage.
 
-Observability: Native Logging Module
-Replaces generic Python print statements with persistent, timestamp-enriched file logs (pipeline.log) graded strictly by severity levels (INFO, WARNING, CRITICAL), ensuring enterprise-grade auditability.
+# Project Structure
 
-Data Schema & Sample Records
-The system expects JSON log batches with the following properties:
+```bash
+project-root/
+│
+├── data/
+│   └── raw/
+│
+├── sql/
+│   └── init_db.sql
+│
+├── src/
+│   ├── pipeline.py
+│   └── app.py
+│
+├── generator.py
+├── docker-compose.yml
+├── requirements.txt
+├── pipeline.log
+└── README.md
 
-timestamp: ISO-8601 string representing event occurrence in UTC.
+# Quick Start
 
-device_id: Alpha-numeric unique hardware key (e.g., DEV-010).
+## 1. Clone Repository
 
-device_type: Equipment category (Gateway, Sensor, Compute).
+```bash
+git clone <your-repository-url>
+cd <repository-name>
+```
 
-event_type: Log severity classifications (INFO, WARNING, ERROR).
 
-message: Text description. When event_type is ERROR, a technical sub-code (e.g., ERR_002) is automatically extracted via regular expressions.
+## 2. Start PostgreSQL Container
 
-duration_ms: Numeric indicator of performance execution latency.
-
-Step-by-Step Execution Guide
-Follow these exact steps in your terminal to initialize the database, generate sample records, process them, and open the visual dashboard.
-
-1. Launch the Containerized Database
-Open your terminal in the root folder of the project (C:\Users\Asus\Desktop\test task) and run the following command to spin up PostgreSQL in the background:
-
+```bash
 docker-compose up -d
+```
 
-Note: Docker automatically applies the database configuration and tables specified inside sql/init_db.sql on startup.
+The database schema is automatically initialized using:
 
-2. Install Python Dependencies
-Install all required libraries specified in the project requirements file:
+```bash
+sql/init_db.sql
+```
 
+
+## 3. Install Dependencies
+
+```bash
 python -m pip install -r requirements.txt
+```
 
-3. Generate Simulated Log Data
-Run the generator script to create a fresh batch of synthetic device telemetry logs containing intentionally corrupted values, empty fields, duplicates, and anomaly spikes:
+## 4. Generate Sample Logs
 
+```bash
 python generator.py
+```
 
-Verification: Check that a new timestamp-named JSON file has appeared inside the data/raw/ folder.
+This creates synthetic telemetry logs inside:
 
-4. Execute the ETL Pipeline
-Run the main ingestion and transformation algorithm to parse the newly generated raw file, clean it, and load the structured output into PostgreSQL:
+```bash
+data/raw/
+```
 
+The generated data intentionally includes:
+
+* duplicate records
+* missing fields
+* corrupted values
+* anomaly spikes
+* latency outliers
+
+---
+
+## 5. Run ETL Pipeline
+
+```bash
 python src/pipeline.py
+```
 
-Observability: Open and inspect the newly created pipeline.log file in your root directory to view data quality statistics and alert statuses.
+The pipeline performs:
 
-5. Open the Web Analytics Dashboard
-Launch the visualization app to explore the processed operational statistics and logs:
+* data validation
+* duplicate removal
+* timestamp parsing
+* regex extraction of error codes
+* transformation & loading into PostgreSQL
 
+Pipeline execution logs are written to:
+
+```bash
+pipeline.log
+```
+
+---
+
+## 6. Launch Dashboard
+
+```bash
 python -m streamlit run src/app.py
+```
 
-Important: If Streamlit prompts you for an email address in the terminal, leave the input completely blank and press Enter. Your web browser will automatically open the interface at http://localhost:8501.
+Dashboard URL:
+
+```text
+http://localhost:8501
+```
+
+If Streamlit asks for an email address, leave it blank and press Enter.
+
+---
+
+# Database Schema
+
+## Dimension Table
+
+* `devices`
+
+## Fact Table
+
+* `device_events`
+
+The schema follows a simplified Star Schema model optimized for analytical queries.
+
+---
+
+# Example Input Record
+
+```json
+{
+  "timestamp": "2026-05-27T14:22:01Z",
+  "device_id": "DEV-010",
+  "device_type": "Gateway",
+  "event_type": "ERROR",
+  "message": "Connection timeout detected ERR_002",
+  "duration_ms": 428
+}
+```
+
+---
+
+# Observability
+
+Each pipeline execution is tracked with:
+
+* processed record count
+* failed record count
+* execution status
+* runtime errors
+* validation statistics
+
+Logs are stored in:
+
+* `pipeline.log`
+* `pipeline_runs` table
+
+---
+
+# Dashboard Metrics
+
+The Streamlit dashboard provides:
+
+* event severity distribution
+* device health monitoring
+* error frequency analysis
+* latency trends
+* failure timelines
+
